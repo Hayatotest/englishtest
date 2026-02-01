@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>英単語テスト</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; max-width: 600px; margin: auto; }
+        button { padding: 10px; margin-top: 10px; }
+        .choice-btn { display: block; margin: 5px 0; padding: 8px; }
+        .correct { background: #c8f7c5; }
+        .wrong { background: #f7c5c5; }
+    </style>
+</head>
+<body>
+
+<h1>英単語テスト</h1>
+
+<label>開始番号: <input id="start" type="number"></label><br><br>
+<label>終了番号: <input id="end" type="number"></label><br><br>
+<h3>レベル別モード</h3>
+<button onclick="setLevel(1,800)">基礎（1〜800）</button>
+<button onclick="setLevel(801,1500)">標準（801〜1500）</button>
+<button onclick="setLevel(1501,1875)">中級（1501〜1875）</button>
+<button onclick="setLevel(1876,2000)">上級（1876〜2000）</button>
+<h3>単語帳モード</h3>
+<button onclick="startWordbook()">単語帳を開く</button>
+<button onclick="startTest()">テスト開始</button>
+
+<hr>
+
+<div id="quiz"></div>
+
+<script src="words.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
